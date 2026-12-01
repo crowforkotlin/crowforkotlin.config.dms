@@ -186,7 +186,7 @@
   "fontFamily": "ChillRoundM",
   "monoFontFamily": "Maple Mono NF CN SemiBold",
   "fontWeight": 700,
-  "notepadFontSize": 10,
+  "notepadFontSize": 11,
   "notepadDefaultMode": "popout",
   "notepadLastCustomTransparency": 0.81,
   "notepadUseCompositorGap": false,
@@ -516,6 +516,12 @@
     },
     "dms_clipboard_search": {
       "trigger": "cb"
+    },
+    "dms_qr_generator": {
+      "trigger": "qrg"
+    },
+    "dms_power": {
+      "trigger": "pw"
     }
   },
   "frameThickness": 16,
@@ -603,7 +609,7 @@
   "dmsWindowsFloatingSeeded": [
     "niri"
   ],
-  "fontScale": 0.96,
+  "fontScale": 0.94,
   "osdPosition": 5,
   "osdAlwaysShowValue": true,
   "osdPositionOverrides": {},
