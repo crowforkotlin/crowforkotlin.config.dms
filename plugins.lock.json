@@ -15,7 +15,7 @@
     },
     "screenRecorderX": {
       "repo": "https://github.com/crowforkotlin/dms-screen-recorder",
-      "commit": "54523294cee6a7b3507e69f875db84e7a76066ec"
+      "commit": "5c98407d4962f537fb121fc63d931d1a04845620"
     }
   }
 }
