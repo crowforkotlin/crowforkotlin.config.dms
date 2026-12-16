@@ -19,16 +19,16 @@
   "screenCapture": {
     "enabled": true,
     "langIndex": 1,
-    "hideCursor": false
+    "hideCursor": true
   },
   "screenRecorderX": {
     "enabled": true,
     "hideCursor": true,
     "recordAudio": true,
-    "codecIndex": 0,
-    "framerateIndex": 6,
+    "codecIndex": 1,
+    "framerateIndex": 4,
     "qualityIndex": 1,
-    "langIndex": 1,
+    "langIndex": 0,
     "savePathIndex": 3,
     "formatIndex": 0,
     "customPath": "/home/crowf/develop/github/crowforkotlin.github.io-source/hexo-shell-script-loader",
