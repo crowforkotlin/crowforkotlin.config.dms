@@ -1,6 +1,11 @@
-# Runtime state
-.firstlaunch
-.changelog-*
+# Per-machine DMS configuration is not synced; only plugin configuration is.
+/*
+!/plugins
+!/plugin_settings.json
+!/plugins.lock.json
+!/.gitignore
+!/.gitmodules
 
-# Clipboard history
-clsettings.json
+# Plugin manager caches
+plugins/.repos/
+plugins/*.meta
